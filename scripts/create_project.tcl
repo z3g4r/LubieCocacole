@@ -1,4 +1,4 @@
-set project_name basys3_lubie_cocacole_vhdl
+set project_name lubie_cocacole_at_basys3
 set project_dir [file normalize [file join [file dirname [info script]] .. vivado_project]]
 set src_dir [file normalize [file join [file dirname [info script]] .. src]]
 set xdc_dir [file normalize [file join [file dirname [info script]] .. constraints]]
