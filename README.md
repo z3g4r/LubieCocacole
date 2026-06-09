@@ -1,4 +1,4 @@
-# basys3_lubie_cocacole_vhdl
+# LubieCocacole @Basys3
 
 Target: Digilent Basys 3, Vivado part `xc7a35tcpg236-1`.
 
